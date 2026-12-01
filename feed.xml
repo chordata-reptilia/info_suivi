@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 11:56:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 00:33:42 +0000</lastBuildDate>
+    <item>
+      <title>[Le Monde Informatique] Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne</title>
+      <link>https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : sanction&lt;/em&gt;&lt;/p&gt;
+Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Services Act.</description>
+      <guid isPermaLink="false">https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne</guid>
+      <pubDate>Mon, 30 Nov 2026 16:06:08 +0000</pubDate>
+    </item>
     <item>
       <title>[Le Monde Informatique] SAP prépare plus de 10 000 suppressions de postes</title>
       <link>https://www.lemondeinformatique.fr/it-direction/sap-prepare-plus-de-10-000-suppressions-de-postes</link>
@@ -1490,17 +1498,6 @@ Communiqué intersyndical du 31 mai 2024
 Le 9 juin prochain se tiendront en France les élections européennes. Celles-ci ont pour but d&amp;rsquo;élire les eurodéputé·es qui représenteront la France au Parlement européen. Les politiques votées au parlement ont un impact direct sur votre quotidien, notamment en matière de conditions et de droit du travail, de politiques salariales et d&amp;rsquo;écologie.</description>
       <guid isPermaLink="false">https://solidaires.ovh/posts/communique-intersyndical-europeennes-mai-2024/</guid>
       <pubDate>Thu, 30 May 2024 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Informatique OVH] Compte-rendu syndical CSE mai 2024</title>
-      <link>https://solidaires.ovh/posts/communique_syndical_cse_2024-05/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : réorganisation&lt;/em&gt;&lt;/p&gt;
-📢 Compte-rendu syndical du CSE du 14 mai 2024 ⏩
-Une réunion du CSE a eu lieu ce mardi 14 mai 2024. Vos élu·es Solidaires informatique vous en livrent un compte-rendu syndical.
-Réorganisation des bureaux de Roubaix
-La direction avait présenté un projet de réorganisation des bureaux de Roubaix, avec un déménagement de la plupart des équipes dans Campus 1 et 2, ainsi que la fusion des deux cantines, a Campus 2.</description>
-      <guid isPermaLink="false">https://solidaires.ovh/posts/communique_syndical_cse_2024-05/</guid>
-      <pubDate>Tue, 28 May 2024 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
