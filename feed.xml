@@ -7,7 +7,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 02 Dec 2026 14:11:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 16:42:08 +0000</lastBuildDate>
+    <item>
+      <title>[Solidaires Informatique (national)] Grève Bedrock 03/12</title>
+      <link>https://solidairesinformatique.org/greve-bedrock-03-12/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève, réorganisation, burnout&lt;/em&gt;&lt;/p&gt;
+Bedrock, filiale de M6, la direction applique la méthode France Télécom Alors que M6 et RTL affichent des profits et des audiences records, leurs dirigeants engagent une procédure pour virer 55 salarié.e.s et mettre un&amp;#8230;
+Lire l’article « Grève Bedrock 03/12 »
+L’article Grève Bedrock 03/12 est apparu en premier sur Solidaires Informatique.</description>
+      <guid isPermaLink="false">https://solidairesinformatique.org/?p=9390</guid>
+      <pubDate>Thu, 03 Dec 2026 11:05:30 +0000</pubDate>
+    </item>
     <item>
       <title>[Le Monde Informatique] Meta simplifie le signalement de contenus illégaux pour échapper à une sanction européenne</title>
       <link>https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne</link>
@@ -1488,16 +1498,6 @@ Communiqué intersyndical (Solidaires informatique, CGT et Printemps écologique
 Le 9 juin dernier, suite à l&amp;rsquo;annonce du résultat des élections européennes lors desquelles le Rassemblement national (RN) a obtenu plus de 30 % des voix, Emmanuel Macron a annoncé la dissolution de l&amp;rsquo;Assemblée nationale. Cette décision entraîne la tenue d&amp;rsquo;élections législatives anticipées</description>
       <guid isPermaLink="false">https://solidaires.ovh/posts/communique-intersyndical-legislatives-juin-2024/</guid>
       <pubDate>Wed, 26 Jun 2024 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Informatique OVH] Communiqué intersyndical - Européennes: pas une voix pour l'extrême droite</title>
-      <link>https://solidaires.ovh/posts/communique-intersyndical-europeennes-mai-2024/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : intersyndicale&lt;/em&gt;&lt;/p&gt;
-Européennes : pas une voix pour l&amp;rsquo;extrême droite
-Communiqué intersyndical du 31 mai 2024
-Le 9 juin prochain se tiendront en France les élections européennes. Celles-ci ont pour but d&amp;rsquo;élire les eurodéputé·es qui représenteront la France au Parlement européen. Les politiques votées au parlement ont un impact direct sur votre quotidien, notamment en matière de conditions et de droit du travail, de politiques salariales et d&amp;rsquo;écologie.</description>
-      <guid isPermaLink="false">https://solidaires.ovh/posts/communique-intersyndical-europeennes-mai-2024/</guid>
-      <pubDate>Thu, 30 May 2024 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
