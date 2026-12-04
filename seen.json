@@ -1999,5 +1999,16 @@
       "burnout"
     ],
     "date": "2026-12-03T11:05:30+00:00"
+  },
+  "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet": {
+    "id": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+    "title": "La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet",
+    "link": "https://www.lemondeinformatique.fr/cybersecurite-conformite/la-nsa-et-les-geants-de-la-tech-alertent-sur-l-avenir-du-chiffrement-internet",
+    "summary": "La NSA et plusieurs acteurs majeurs de la technologie américaine appellent à accélérer la migration vers des systèmes de chiffrement résistants aux ordinateurs quantiques. Cette mobilisation intervient après des découvertes réalisées par des entreprises spécialisées dans l'IA, susceptibles de fragiliser certaines protections cryptographiques actuelles.",
+    "source": "Le Monde Informatique",
+    "keywords": [
+      "mobilisation"
+    ],
+    "date": "2026-12-04T16:17:56+00:00"
   }
 }
