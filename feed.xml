@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Fri, 11 Dec 2026 09:34:01 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 02:56:04 +0000</lastBuildDate>
     <item>
       <title>[Solidaires Informatique OVH] Soutien au mouvement de grève en cours</title>
       <link>https://solidaires.ovh/posts/greve-10-decembre-2026/</link>
@@ -16,6 +16,14 @@ Notre position
 La section Solidaires Informatique OVH soutient la grève en cours notamment dans le DC de Gravelines qui a débuté ce jour. Elle a mobilisé aujourd&amp;rsquo;hui près de la moitié des salariées du site et est reconduite pour vendredi. Les revendications des salariées sont parfaitement légitimes et doivent être entendues par la direction, qui, pour l&amp;rsquo;instant, n&amp;rsquo;a pas enclenché de dialogue sérieux mais a concentré ses efforts sur la répression et les tentatives de casser le m</description>
       <guid isPermaLink="false">https://solidaires.ovh/posts/greve-10-decembre-2026/</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[CGT IBM France] La GEPP : un Plan de Départ Volontaire PERMANENT… AU RABAIS !</title>
+      <link>https://ibm.syndicatcgt.fr/2026/12/la-gepp-un-plan-de-depart-volontaire-permanent-au-rabais/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : plan de départ&lt;/em&gt;&lt;/p&gt;
+Jeudi 12 novembre 2026 avait lieu la deuxième réunion dite de négociation, concernant un nouvel avenant à l’accord GEPP (Gestion Prévisionnelle des Emplois et des Parcours Professionnels) en vigueur.L’accord GEPP en vigueur concerne l’anticipation des métiers et formation, l’accompagnement de [&amp;#8230;]</description>
+      <guid isPermaLink="false">https://ibm.syndicatcgt.fr/?p=2460</guid>
+      <pubDate>Sat, 05 Dec 2026 17:15:52 +0000</pubDate>
     </item>
     <item>
       <title>[Le Monde Informatique] La NSA et les géants de la tech alertent sur l'avenir du chiffrement Internet</title>
@@ -1466,17 +1474,6 @@ L&amp;rsquo;abrogation de la réforme des retraites
 Le redéveloppement des services publics (santé, éducation, etc.) détruits par les mesures politi</description>
       <guid isPermaLink="false">https://solidaireslucca.org/posts/greve-1-octobre-2024/</guid>
       <pubDate>Thu, 26 Sep 2024 09:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Back Market] Grève et manifestation du 1er octobre</title>
-      <link>https://backmarket.solidairesinformatique.org/fr/actualites/2024-09-05/greve-manifestations-1er-octobre-2024/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève, manifestation&lt;/em&gt;&lt;/p&gt;
-La nomination de Michel Barnier comme premier ministre par Emmanuel Macron vise à poursuivre l&amp;rsquo;orientation libérale
-des précédents gouvernements, sans tenir compte du désaveu massif de sa politique lors des dernières élections.
-Elle ne répond pas aux urgences sociales et écologiques.
-Solidaires appelle à la grève le 1er octobre&amp;hellip;</description>
-      <guid isPermaLink="false">https://backmarket.solidairesinformatique.org/fr/actualites/2024-09-05/greve-manifestations-1er-octobre-2024/</guid>
-      <pubDate>Wed, 04 Sep 2024 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
