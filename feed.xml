@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Mon, 14 Dec 2026 10:17:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 07:47:48 +0000</lastBuildDate>
     <item>
       <title>[Solidaires Informatique OVH] Soutien au mouvement de grève en cours</title>
       <link>https://solidaires.ovh/posts/greve-10-decembre-2026/</link>
@@ -50,6 +50,21 @@ L’article Grève Bedrock 03/12 est apparu en premier sur Solidaires Informatiq
 Facebook et Instagram vont réduire à deux clics l'accès aux outils de signalement de contenus illicites dans l'Union européenne. Meta s'engage également à améliorer les recours contre les décisions de modération, après des manquements relevés par Bruxelles au titre du Digital Services Act.</description>
       <guid isPermaLink="false">https://www.lemondeinformatique.fr/cybersecurite-conformite/meta-simplifie-le-signalement-de-contenus-illegaux-pour-echapper-a-une-sanction-europeenne</guid>
       <pubDate>Mon, 30 Nov 2026 16:06:08 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Solidaires Systerel] Grève le 24/12 à Systerel</title>
+      <link>https://solidaires-systerel.frama.io/posts/2026-11-30_greve_24_decembre/greve_24_decembre/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève&lt;/em&gt;&lt;/p&gt;
+Bonjour tout le monde,
+Récemment la direction a introduit deux nouvelles mesures à Systerel sans consulter le CSE :
+
+la demande de revenir 3 jours sur site par semaine, communiquée par les managers,
+et l&amp;rsquo;interdiction de télétravail le 24 décembre.
+
+Des collègues ont critiqué ces mesures, d&amp;rsquo;autres ne les ont pas comprises : la demande de revenir 3 jours sur site est-elle une obligation ? Pourquoi interdire le télétravail le 24 décembre ?
+Nous avons donc recueilli vos retours sur ces d</description>
+      <guid isPermaLink="false">https://solidaires-systerel.frama.io/posts/2026-11-30_greve_24_decembre/greve_24_decembre/</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Le Monde Informatique] SAP prépare plus de 10 000 suppressions de postes</title>
@@ -1461,19 +1476,6 @@ et le développement des services publics (transports, santé, éducation, Poste
 Vous pouvez trouver l&amp;rsquo;appel à la grève en détail ici : https://solidaires.org/sinformer-et-agir/actualites-et-mobilisations/nationales/tract-se-mobiliser-pour</description>
       <guid isPermaLink="false">https://solidaires-systerel.frama.io/posts/2024-09-30_greve_1er_oct/2024-09-30_greve_1er_oct/</guid>
       <pubDate>Sun, 29 Sep 2024 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Lucca] 1er octobre – En grève pour nos retraites, salaires et services publics</title>
-      <link>https://solidaireslucca.org/posts/greve-1-octobre-2024/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève, manifestation&lt;/em&gt;&lt;/p&gt;
-La nomination de Michel Barnier comme Premier ministre est l&amp;rsquo;aveu du pire pour l&amp;rsquo;avenir de la France, et annonce encore des reculs sociaux importants.
-Parmi les travailleurs, les revendications sont claires, à l&amp;rsquo;opposé de l&amp;rsquo;austérité, nous souhaitons
-
-L&amp;rsquo;augmentation des salaires, avec l&amp;rsquo;indexation sur l&amp;rsquo;inflation
-L&amp;rsquo;abrogation de la réforme des retraites
-Le redéveloppement des services publics (santé, éducation, etc.) détruits par les mesures politi</description>
-      <guid isPermaLink="false">https://solidaireslucca.org/posts/greve-1-octobre-2024/</guid>
-      <pubDate>Thu, 26 Sep 2024 09:30:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
