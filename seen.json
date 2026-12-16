@@ -2054,5 +2054,16 @@
       "sanction"
     ],
     "date": "2026-12-15T12:00:00+00:00"
+  },
+  "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes": {
+    "id": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+    "title": "IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes",
+    "link": "https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes",
+    "summary": "Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes, droit à la déconnexion et protection renforcée des données personnelles des salariés.",
+    "source": "Le Monde Informatique",
+    "keywords": [
+      "licenciement"
+    ],
+    "date": "2026-12-16T14:34:30+00:00"
   }
 }

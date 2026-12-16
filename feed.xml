@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:39:09 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 22:25:16 +0000</lastBuildDate>
+    <item>
+      <title>[Le Monde Informatique] IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes</title>
+      <link>https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : licenciement&lt;/em&gt;&lt;/p&gt;
+Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer plus strictement l’utilisation de l'IA dans le monde du travail. Au programme, interdiction des licenciements décidés par des algorithmes, droit à la déconnexion et protection renforcée des données personnelles des salariés.</description>
+      <guid isPermaLink="false">https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes</guid>
+      <pubDate>Wed, 16 Dec 2026 14:34:30 +0000</pubDate>
+    </item>
     <item>
       <title>[Le Monde Informatique] Cyberattaques contre 700 supermarchés : l'UE sanctionne une unité iranienne</title>
       <link>https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne</link>
@@ -1460,15 +1468,6 @@ Le CSE a décidé de se saisir du sujet </description>
 English Below Nos organisations syndicales tiennent à remercier tous les salarié-es d’avoir une fois de plus répondu en nombre à notre appel. Nous avons dépassé les 1000 personnes en France (nous étions 700 en février dernier). A Paris, nous étions plus de 300 grévistes (environ 40% des effectifs) au pic...</description>
       <guid isPermaLink="false">https://siubiparis.github.io/2024-10-25-RetourGreve/</guid>
       <pubDate>Fri, 25 Oct 2024 06:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Ubisoft Paris] UBISOFT EN GREVE</title>
-      <link>https://siubiparis.github.io/2024-10-01-Greve/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève&lt;/em&gt;&lt;/p&gt;
-15-16-17 Octobre - 
-          Guillemot et sa cour ont brutalement imposé un retour au bureau obligatoire, 3 jours par semaine. Comme à son habitude, la direction n’a fourni aucun argument ni justification. Quid des collègues qui ne peuvent pas revenir, pour des raisons de santé, de vie personnelle, de situation géographique ? Ils prennent...</description>
-      <guid isPermaLink="false">https://siubiparis.github.io/2024-10-01-Greve/</guid>
-      <pubDate>Tue, 01 Oct 2024 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
