@@ -7,7 +7,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Sun, 20 Dec 2026 05:23:27 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 10:57:34 +0000</lastBuildDate>
+    <item>
+      <title>[Solidaires Informatique OVH] Grève des datacentres, quel dénouement possible ?</title>
+      <link>https://solidaires.ovh/posts/greve-decembre-suite/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève&lt;/em&gt;&lt;/p&gt;
+Point sur le mouvement
+AG du 18 décembre
+Ce vendredi 18 décembre a eu lieu une Assemblée Générale avec les trois sites actuellement mobilisés (Gravelines, Roubaix, Strasbourg). Cette AG a permis de s&amp;rsquo;assurer que les organisations syndicales présentes ont la confiance des grévistes pour mener les négociations en leur nom. Elle a aussi été le premier moment où les 3 sites se sont vus en direct, afin de permettre à chacun de se conforter par le soutien de camarades distants.</description>
+      <guid isPermaLink="false">https://solidaires.ovh/posts/greve-decembre-suite/</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Le Monde Informatique] IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes</title>
       <link>https://www.lemondeinformatique.fr/donnees-ia/ia-au-travail-l-europe-veut-interdire-les-licenciements-decides-par-les-algorithmes</link>
@@ -1460,14 +1470,6 @@ Vous le savez peut-être : cette année, plusieurs collègues ont connu des arr�
 Le CSE a décidé de se saisir du sujet </description>
       <guid isPermaLink="false">https://solidaires-systerel.frama.io/posts/2024-11-21_rps_cas_par_cas/2024-11-21_rps_cas_par_cas/</guid>
       <pubDate>Wed, 20 Nov 2024 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Ubisoft Paris] Retour sur la grève</title>
-      <link>https://siubiparis.github.io/2024-10-25-RetourGreve/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève&lt;/em&gt;&lt;/p&gt;
-English Below Nos organisations syndicales tiennent à remercier tous les salarié-es d’avoir une fois de plus répondu en nombre à notre appel. Nous avons dépassé les 1000 personnes en France (nous étions 700 en février dernier). A Paris, nous étions plus de 300 grévistes (environ 40% des effectifs) au pic...</description>
-      <guid isPermaLink="false">https://siubiparis.github.io/2024-10-25-RetourGreve/</guid>
-      <pubDate>Fri, 25 Oct 2024 06:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

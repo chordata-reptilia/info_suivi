@@ -2065,5 +2065,16 @@
       "licenciement"
     ],
     "date": "2026-12-16T14:34:30+00:00"
+  },
+  "https://solidaires.ovh/posts/greve-decembre-suite/": {
+    "id": "https://solidaires.ovh/posts/greve-decembre-suite/",
+    "title": "Grève des datacentres, quel dénouement possible ?",
+    "link": "https://solidaires.ovh/posts/greve-decembre-suite/",
+    "summary": "Point sur le mouvement\nAG du 18 décembre\nCe vendredi 18 décembre a eu lieu une Assemblée Générale avec les trois sites actuellement mobilisés (Gravelines, Roubaix, Strasbourg). Cette AG a permis de s&rsquo;assurer que les organisations syndicales présentes ont la confiance des grévistes pour mener les négociations en leur nom. Elle a aussi été le premier moment où les 3 sites se sont vus en direct, afin de permettre à chacun de se conforter par le soutien de camarades distants.",
+    "source": "Solidaires Informatique OVH",
+    "keywords": [
+      "grève"
+    ],
+    "date": "2026-12-19T00:00:00+00:00"
   }
 }
