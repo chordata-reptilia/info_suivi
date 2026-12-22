@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:55:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:22:36 +0000</lastBuildDate>
+    <item>
+      <title>[Solidaires Informatique OVH] « La situation dans nos datacentres » : tout va bien, ou presque… selon le PDG</title>
+      <link>https://solidaires.ovh/posts/greve-decembre-debunk-mail/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : grève&lt;/em&gt;&lt;/p&gt;
+Le 15 décembre 2026, 5 jours après le début de la grève, Octave Klaba s&amp;rsquo;est fendu d&amp;rsquo;un courriel auprès des salarié·es d&amp;rsquo;OVH France intitulé « La situation dans nos datacentres ». Nous avons toutes et tous lu ce courriel. Mais ce qui nous a frappés, c&amp;rsquo;est ce qu&amp;rsquo;il ne dit pas. Alors, plutôt que de commenter ses mots, la section Solidaires Informatique OVH a choisi d&amp;rsquo;y répondre autrement.</description>
+      <guid isPermaLink="false">https://solidaires.ovh/posts/greve-decembre-debunk-mail/</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>[Solidaires Informatique OVH] Grève des datacentres, quel dénouement possible ?</title>
       <link>https://solidaires.ovh/posts/greve-decembre-suite/</link>
@@ -17,6 +25,16 @@ AG du 18 décembre
 Ce vendredi 18 décembre a eu lieu une Assemblée Générale avec les trois sites actuellement mobilisés (Gravelines, Roubaix, Strasbourg). Cette AG a permis de s&amp;rsquo;assurer que les organisations syndicales présentes ont la confiance des grévistes pour mener les négociations en leur nom. Elle a aussi été le premier moment où les 3 sites se sont vus en direct, afin de permettre à chacun de se conforter par le soutien de camarades distants.</description>
       <guid isPermaLink="false">https://solidaires.ovh/posts/greve-decembre-suite/</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Solidaires Lucca] Chez Lucca, aucun·e salarié·e n'est protégé·e</title>
+      <link>https://solidaireslucca.org/posts/2026-12-17-chez-lucca-aucun-salarie-protege/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : licenciement, discrimination&lt;/em&gt;&lt;/p&gt;
+Répression syndicale (partie 2)
+L’entretien de licenciement de lae délégué·e syndical·e de la section Solidaires Informatique de Lucca, et élu·e CSE, a eu lieu dans la matinée du 14 décembre, après 11 jours de mise à pied conservatoire injustifiée.
+La raison invoquée pour le licenciement serait “le manquement à l’obligation de prendre soin de la santé et de la sécurité des autres”, en pointant des désaccords qu’iel aurait formulés par le passé. Pourtant, aucun rappel à l’ordre n’a jamais été eff</description>
+      <guid isPermaLink="false">https://solidaireslucca.org/posts/2026-12-17-chez-lucca-aucun-salarie-protege/</guid>
+      <pubDate>Thu, 17 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Le Monde Informatique] IA au travail : l'Europe veut interdire les licenciements décidés par les algorithmes</title>
@@ -33,6 +51,15 @@ Avec son projet de Quality Jobs Act, la Commission européenne entend encadrer p
 Après les cyberattaques ayant perturbé les installations frigorifiques de 700 supermarchés français, l'Union européenne sanctionne trois ressortissants iraniens et une unité cyber-offensive liée aux Gardiens de la révolution islamique. Bruxelles attribue également à cette organisation des opérations de sabotage contre des installations hydroélectriques. Le bilan fait état d'importantes pertes de marchandises et d'au moins 15 incendies.</description>
       <guid isPermaLink="false">https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaques-contre-700-supermarches-l-ue-sanctionne-une-unite-iranienne</guid>
       <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>[Solidaires Lucca] Lucca veut licencier la déléguée syndicale Solidaires Informatique !</title>
+      <link>https://solidaireslucca.org/posts/2026-12-10-lucca-veut-licencier-la-deleguee-syndicale/</link>
+      <description>&lt;p&gt;&lt;em&gt;Mots-clés : licenciement&lt;/em&gt;&lt;/p&gt;
+Répression syndicale !
+Le 3 décembre, lae délégué·e syndical·e de la section Solidaires Informatique de Lucca, et élu·e CSE, a été mis·e à pied à titre conservatoire en vue d’un entretien de licenciement prévu le 14 décembre.</description>
+      <guid isPermaLink="false">https://solidaireslucca.org/posts/2026-12-10-lucca-veut-licencier-la-deleguee-syndicale/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:00:00 +0000</pubDate>
     </item>
     <item>
       <title>[Solidaires Informatique OVH] Soutien au mouvement de grève en cours</title>
@@ -1443,33 +1470,6 @@ Les raisons sont multiples, aussi bien chez SNCF que dans les autres entreprises
 Tous nos droits s</description>
       <guid isPermaLink="false">https://scts.solidairesinformatique.org/posts/appel-%C3%A0-la-gr%C3%A8ve-du-12-d%C3%A9cembre/</guid>
       <pubDate>Tue, 10 Dec 2024 23:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Ubisoft Paris] Négociations chez Ubisoft</title>
-      <link>https://siubiparis.github.io/2024-12-06-TT-DialogueDeSourds/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : intersyndicale&lt;/em&gt;&lt;/p&gt;
-un dialogue de sourds préoccupant - 
-          Dans un contexte de tensions croissantes autour des négociations sur le télétravail chez Ubisoft, l’intersyndicale alerte sur une situation particulièrement préoccupante. Les négociations sont faites en urgence pour se terminer fin janvier, les représentant-es du personnel font face à une direction intérimaire, les principaux décideurs étant absents. La proposition d’accord...</description>
-      <guid isPermaLink="false">https://siubiparis.github.io/2024-12-06-TT-DialogueDeSourds/</guid>
-      <pubDate>Fri, 06 Dec 2024 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Ubisoft Paris] LICENCIEMENTS CHEZ UBISOFT</title>
-      <link>https://siubiparis.github.io/2024-12-05-Licenciements/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : licenciement&lt;/em&gt;&lt;/p&gt;
-Soutiens aux salarié-es - 
-          English Below La direction d’Ubisoft annonçait hier l’arrêt du jeu XDefiant entraînant la fermeture des studios de San Francisco et Osaka, licenciant ainsi plus de 250 personnes. Pourtant, mi-octobre, l’entreprise communiquait encore sur la pérennité du jeu, assurant alors aux joueur-euses et à la presse qu’il n’y avait aucun plan...</description>
-      <guid isPermaLink="false">https://siubiparis.github.io/2024-12-05-Licenciements/</guid>
-      <pubDate>Thu, 05 Dec 2024 07:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>[Solidaires Systerel] Burnout, épuisement pro, RPS : aller au delà du cas par cas</title>
-      <link>https://solidaires-systerel.frama.io/posts/2024-11-21_rps_cas_par_cas/2024-11-21_rps_cas_par_cas/</link>
-      <description>&lt;p&gt;&lt;em&gt;Mots-clés : burnout&lt;/em&gt;&lt;/p&gt;
-Vous le savez peut-être : cette année, plusieurs collègues ont connu des arrêts de travail pour épuisement professionnel, ou burnout. Au delà de ces cas extrêmes, d&amp;rsquo;autres collègues vivent des situations de travail complexes : surcharge (ou sous-charge), changements de projet au pied levé, manque de visibilité à court terme, manque d&amp;rsquo;autonomie, de reconnaissance, engendrant stress, fatigue et souffrance. On parle de Risques Psycho-Sociaux (RPS).
-Le CSE a décidé de se saisir du sujet </description>
-      <guid isPermaLink="false">https://solidaires-systerel.frama.io/posts/2024-11-21_rps_cas_par_cas/2024-11-21_rps_cas_par_cas/</guid>
-      <pubDate>Wed, 20 Nov 2024 23:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
